@@ -1,0 +1,429 @@
+/* Template 4: Design - Editorial Modern */
+
+.template-design {
+    background:
+        radial-gradient(circle at top right, rgba(240, 170, 136, 0.22), transparent 28%),
+        linear-gradient(180deg, #fffdf9 0%, #ffffff 38%);
+}
+
+.template-design .invoice-header {
+    display: block;
+    margin-top: 0;
+}
+
+.template-design .invoice-footer {
+    display: block;
+}
+
+.header-gradient {
+    display: none;
+}
+
+.invoice-header {
+    position: relative;
+    padding: 12px 0 0;
+    margin-bottom: 28px;
+    z-index: 1;
+    background: linear-gradient(135deg, #f6c9b1 0%, #f6e3d6 58%, #eef7f3 100%);
+    background-size: 100% 88px;
+    background-repeat: no-repeat;
+    border-radius: 20px;
+}
+
+.header-content-wrapper {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 248px;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 8px 10px 12px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: initial;
+    min-width: 0;
+}
+
+.logo-container {
+    background: rgba(255, 255, 255, 0.94);
+    padding: 10px;
+    border-radius: 16px;
+    border: 1px solid rgba(225, 198, 185, 0.9);
+    box-shadow: 0 8px 18px rgba(110, 73, 58, 0.06);
+}
+
+.logo {
+    max-width: 124px;
+    max-height: 54px;
+    object-fit: contain;
+    display: block;
+}
+
+.company-header-info {
+    color: #5d463f;
+    padding-top: 2px;
+}
+
+.company-name-large {
+    font-size: 18pt;
+    font-weight: 700;
+    margin-bottom: 4px;
+    letter-spacing: -0.03em;
+}
+
+.company-tagline {
+    font-size: 8pt;
+    color: #7f6b63;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+.header-right {
+    text-align: right;
+    width: 100%;
+}
+
+.invoice-meta-card {
+    background: #ffffff;
+    padding: 11px 12px 10px;
+    border-radius: 16px;
+    box-shadow: 0 8px 18px rgba(107, 73, 58, 0.06);
+    display: block;
+    width: 100%;
+    min-width: 0;
+    border: 1px solid #f1dfd6;
+}
+
+.invoice-type-display {
+    font-size: 13pt;
+    font-weight: 700;
+    color: #db6b57;
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+}
+
+.meta-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    gap: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #f4e5de;
+}
+
+.meta-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.meta-label {
+    font-size: 8.5pt;
+    color: #a08b84;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-weight: 700;
+}
+
+.meta-value {
+    font-size: 9.5pt;
+    color: #2e201b;
+    font-weight: 700;
+}
+
+.billing-section {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 32px;
+}
+
+.billing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.billing-card {
+    padding: 16px;
+    border-radius: 16px;
+    border: 1px solid #eee0d7;
+    box-shadow: 0 8px 18px rgba(92, 62, 49, 0.04);
+}
+
+.from-card {
+    background: #fff9f5;
+    border-color: #f3d6c8;
+}
+
+.to-card {
+    background: #f7fcfa;
+    border-color: #cfe7df;
+}
+
+.card-label {
+    font-size: 8pt;
+    font-weight: 700;
+    color: #8c6e62;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.company-info-block,
+.customer-info-block-right {
+    font-size: 9.25pt;
+    color: #4d3c36;
+    line-height: 1.5;
+}
+
+.template-design .company-info-block {
+    border-left: none;
+    padding-left: 0;
+}
+
+.company-name {
+    font-weight: 700;
+    font-size: 12pt;
+    color: #271a15;
+    margin-bottom: 6px;
+    letter-spacing: -0.02em;
+}
+
+.customer-name-right {
+    font-weight: 700;
+    font-size: 11.5pt;
+    color: #1e4038;
+    margin-bottom: 6px;
+    letter-spacing: -0.02em;
+}
+
+.customer-address-right,
+.customer-phone-right {
+    color: #6d706d;
+    margin-bottom: 6px;
+}
+
+.items-section {
+    margin-bottom: 30px;
+}
+
+.items-container {
+    background: #ffffff;
+    padding: 8px 8px 10px;
+    border-radius: 18px;
+    border: 1px solid #efe1d7;
+    box-shadow: 0 8px 18px rgba(92, 62, 49, 0.04);
+}
+
+.table-header-row {
+    display: flex;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #fff1e9 0%, #fbf6f2 100%);
+    font-weight: 700;
+    font-size: 8.25pt;
+    color: #8d6a5f;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.table-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.item-row-display {
+    display: flex;
+    padding: 12px;
+    background: linear-gradient(180deg, #ffffff 0%, #fffaf7 100%);
+    border-radius: 14px;
+    align-items: center;
+    border: 1px solid #f2e5db;
+    box-shadow: 0 4px 10px rgba(105, 73, 57, 0.03);
+}
+
+.col-desc {
+    width: 50%;
+    font-weight: 600;
+    color: #2c1d18;
+    font-size: 9.5pt;
+}
+
+.col-qty {
+    width: 15%;
+    text-align: center;
+    color: #75655e;
+    font-size: 9pt;
+}
+
+.col-price {
+    width: 15%;
+    text-align: right;
+    color: #75655e;
+    font-size: 9pt;
+}
+
+.col-total {
+    width: 20%;
+    text-align: right;
+    font-weight: 700;
+    color: #db6b57;
+    font-size: 9.5pt;
+}
+
+.summary-section {
+    margin-bottom: 30px;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.72fr);
+    gap: 16px;
+    align-items: start;
+}
+
+.notes-panel {
+    background: #fffaf5;
+    padding: 16px;
+    border-radius: 16px;
+    border: 1px solid #f0dfd4;
+    box-shadow: 0 8px 18px rgba(97, 65, 52, 0.04);
+    min-height: 140px;
+}
+
+.panel-title {
+    font-size: 8.25pt;
+    font-weight: 700;
+    color: #8c6d61;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+}
+
+.notes-content {
+    font-size: 9pt;
+    color: #6e5b53;
+    line-height: 1.45;
+    white-space: pre-line;
+}
+
+.summary-panel {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.summary-box {
+    background: linear-gradient(135deg, #dd6d56 0%, #f0a976 100%);
+    width: 100%;
+    max-width: 260px;
+    padding: 16px;
+    border-radius: 16px;
+    min-width: 0;
+    box-shadow: 0 10px 22px rgba(221, 109, 86, 0.18);
+}
+
+.totals-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #ffffff;
+}
+
+.totals-table th,
+.totals-table td {
+    padding: 8px 0;
+    font-size: 9pt;
+}
+
+.totals-table th {
+    text-align: left;
+    font-weight: 700;
+    opacity: 0.88;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 8.75pt;
+}
+
+.totals-table td {
+    text-align: right;
+    font-weight: 700;
+}
+
+.totals-table tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.totals-table tr:last-child {
+    border-bottom: none;
+}
+
+.totals-table .grand-total-row th,
+.totals-table .grand-total-row td {
+    padding-top: 10px;
+    font-size: 11.5pt;
+    font-weight: 700;
+    opacity: 1;
+}
+
+.invoice-footer {
+    margin-top: 32px;
+    padding-top: 16px;
+    border-top: 1px solid #eadbd2;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.footer-brand {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 14px;
+    border: 1px solid #f1dfd6;
+    border-radius: 999px;
+    background: #fff7f3;
+    box-shadow: 0 10px 26px rgba(97, 62, 50, 0.06);
+}
+
+.footer-logo-img {
+    height: 32px;
+    object-fit: contain;
+}
+
+.text-logo {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+    font-size: 12pt;
+    color: #db6b57;
+    letter-spacing: -0.02em;
+}
+
+@media (max-width: 760px) {
+    .template-design .header-content-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .template-design .header-right {
+        width: 100%;
+    }
+
+    .template-design .billing-grid,
+    .template-design .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .template-design .summary-box {
+        max-width: none;
+    }
+}
